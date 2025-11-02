@@ -1,0 +1,84 @@
+body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background-color: #f4f4f9;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        form {
+            display: grid;
+            gap: 15px;
+            margin-bottom: 30px;
+            padding: 20px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+        label {
+            font-weight: bold;
+            margin-bottom: 10px;
+            
+        }
+        input[type="text"], input[type="email"] {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+    .button-group {
+    display: flex;
+    justify-content: space-between; /* Evenly space the three buttons */
+    gap: 15px;
+    margin-top: 20px;
+}
+
+/* Make all buttons in the group equally sized */
+.button-group button {
+    flex-grow: 1; /* Allows buttons to take up equal space */
+    padding: 10px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    /* Other common button styles... */
+}
+
+/* Optional: Different colors for action buttons */
+#deleteLastBtn {
+    background-color: #ffc107; /* Yellow for warning/undo */
+    color: #343a40;
+}
+#clearTableBtn {
+    background-color: #dc3545; /* Red for destructive action */
+    color: white;
+}
+        button:hover {
+            background-color: #0056b3;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #007bff;
+            color: white;
+        }
+        /* Style the table head to be initially hidden if no data is present */
+        #userTable thead {
+            /*display: none;*/
+        }
+        .container h1, h2  {
+            text-align: center;
+            margin-bottom: 20px;
+        }
